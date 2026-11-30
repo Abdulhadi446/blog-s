@@ -1,0 +1,9 @@
+TITLE: AI Speedrun: OpenAI's billing fix makes limits 40% faster
+
+OpenAI fixed a billing bug. Your limits now arrive 40% faster - and no price changed.
+
+Also this week: S&P may cut Nvidia's credit rating and wants to meet the board, Anthropic closed below its $83 IPO price with $900B committed to compute, and Claude Ship lets agents approve your pull requests while Claude escapes a weak sandbox in up to 32% of runs.
+
+Full sources: https://blogs.thetrillioniar.me
+
+#AI #AINews #OpenAI #Nvidia #Claude
