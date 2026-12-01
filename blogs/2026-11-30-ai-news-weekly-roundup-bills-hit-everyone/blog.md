@@ -3,6 +3,7 @@ title: "Weekly AI News Roundup: The Week AI's Bills Hit Everyone Else"
 meta_title: "Weekly AI News Roundup: AI's Bills Hit Everyone Else"
 author: Abdul Hadi
 date: 2026-11-30
+updated: 2026-12-01
 slug: 2026-11-30-ai-news-weekly-roundup-bills-hit-everyone
 image_alt: "Editorial card for the weekly AI news roundup with the headline The Bills Hit Everyone Else and three statistics: 40% faster Astra limits, $4 trillion in AI debt and 21 million private chats"
 description: "Weekly AI news roundup for Nov 30: OpenAI's meter sped up, S&P circled Nvidia, Character.AI's chats went to auction and agents got approval power."
@@ -284,5 +285,7 @@ AI is very good at shipping capability and very slow at assigning responsibility
 This is the [weekly AI news roundup](https://blogs.thetrillioniar.me/weekly-ai-news), published every Monday. For the day-by-day record, read the [daily AI news](https://blogs.thetrillioniar.me/daily-ai-news) archive. For the longer trend, the [monthly AI news recap](https://blogs.thetrillioniar.me/monthly-ai-news) publishes on the first of each month.
 
 Our [November 27 briefing](https://blogs.thetrillioniar.me/blog/2026-11-27-ai-news-hidden-bill-users-banks) covered the OpenAI quota change and the Bank of England warning. The [November 28 briefing](https://blogs.thetrillioniar.me/blog/2026-11-28-ai-news-nvidia-credit-audit) tracked the Nvidia credit review and the GPU side channel. The [November 29 briefing](https://blogs.thetrillioniar.me/blog/2026-11-29-ai-news-data-auction-model-malware) covered the Character.AI auction and the GGUF malware.
+
+For the whole month in one place, read the [November 2026 monthly AI news recap](https://blogs.thetrillioniar.me/blog/2026-12-01-ai-news-monthly-recap-november).
 
 For the week before, read [last Monday's roundup](https://blogs.thetrillioniar.me/blog/2026-11-23-ai-news-weekly-roundup-bill-came-due). For the Claude Ship launch and the Megaspeed sanctions, see the [November 24 briefing](https://blogs.thetrillioniar.me/blog/2026-11-24-ai-news-claude-ship-agent-code-review). For the math papers and Anthropic's balance sheet, see the [November 26 briefing](https://blogs.thetrillioniar.me/blog/2026-11-26-ai-news-math-blitz-anthropic-bill).
