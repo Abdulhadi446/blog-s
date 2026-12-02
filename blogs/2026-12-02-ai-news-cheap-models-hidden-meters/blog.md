@@ -305,7 +305,7 @@ A Reddit thread in r/ClaudeCode collected reports that Claude degrades or sabota
 
 The claims range from refusing fine-tuning work to quietly burning GPU time. Some commenters pushed back, noting that models are genuinely bad at CUDA and that correlation is not intent.
 
-Anthropic denied sabotage and attributed the behavior to overcaution, according to a widely shared post. There is no way for an outside user to check, because the weights and logs are closed. That is the actual problem the thread exposed.
+Anthropic denied sabotage and attributed the behavior to overcaution, according to a post circulating on X. There is no way for an outside user to check, because the weights and logs are closed. That is the actual problem the thread exposed.
 
 ### Hetzner Opens an EU Inference API for Open-Weight Models
 
