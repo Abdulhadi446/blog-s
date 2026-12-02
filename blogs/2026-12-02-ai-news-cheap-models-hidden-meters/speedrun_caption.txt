@@ -1,0 +1,9 @@
+TITLE: AI Speedrun: 20 Siri tokens a day, down 94 percent
+
+Apple cut Siri's daily AI allowance from 320 tokens to 20. That is a 94% drop, overnight.
+
+Same day, Amazon shipped Ergo - 55B open parameters at 2,200 tokens a second. Google's Antigravity charged 4x quota for custom agents with no release note. And 23% of a Claude coding bill went to caches expiring during coffee breaks.
+
+The full briefing: https://blogs.thetrillioniar.me
+
+#AI #AINews #LLM #Apple #Amazon
