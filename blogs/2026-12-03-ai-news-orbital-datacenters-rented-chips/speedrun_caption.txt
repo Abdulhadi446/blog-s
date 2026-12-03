@@ -1,0 +1,9 @@
+TITLE: AI Speedrun: one million satellites approved for orbital AI
+
+One million satellites are approved to carry AI datacenters into orbit.
+
+Nvidia's Kyber Galaxy packs 72 GPUs into a rack built for space. Jensen Huang spent 11 hours admitting Nvidia chips were smuggled to China. Claude now runs on your own servers, and Meta would rather rent Google's chips than buy them.
+
+The full briefing: https://blogs.thetrillioniar.me
+
+#AI #AINews #Nvidia #LLM #Datacenters
