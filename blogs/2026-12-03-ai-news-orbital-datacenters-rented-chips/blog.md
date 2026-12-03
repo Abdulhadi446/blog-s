@@ -6,7 +6,7 @@ date: 2026-12-03
 updated: 2026-12-03
 slug: 2026-12-03-ai-news-orbital-datacenters-rented-chips
 image_alt: "Editorial card for Daily AI News Dec 3 with the headline The Exit Plan and three statistics: 1M satellites approved, 28% of Flock cut, and $12.2B Salesforce guide missed"
-description: "Daily AI news for Dec 3: Nvidia puts a datacenter in orbit, Meta rents Google TPUs, Claude goes on-prem, and Flock cuts 28% of staff."
+description: "Daily AI news for Dec 3: Nvidia plans an orbital datacenter, Meta rents Google TPUs, Claude goes on-prem, and Flock cuts 28% of staff."
 keywords: daily AI news, AI news today, orbital datacenters, Nvidia SpaceX, Kyber Galaxy, Meta TPU lease, Claude on-prem, Flock layoffs, Salesforce guidance, Siri AI news
 tags: AI, LLM, TechNews, Nvidia, Chips, Policy, Privacy
 ---
