@@ -178,7 +178,7 @@ Redmond's own police technology policy requires the department to inform the pub
 
 The city's public technology page lists drones and body-worn cameras. It does not list Fusus, the real-time center or the AI monitoring cameras.
 
-A March 2026 council update said upgrading traffic cameras "does not add new surveillance capability or purposes." In reality, the upgrade enabled plate reading and AI search. The old cameras could not do either.
+A March 2026 council update said the camera upgrade "does not add new surveillance capability or purposes." The upgrade added plate reading and AI search. The old cameras could not do either.
 
 ### What the System Can Do
 
