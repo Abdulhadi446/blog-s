@@ -15,7 +15,7 @@ tags: AI, LLM, TechNews, Security, Policy, Chips
 
 ### The Ledger Opened
 
-The daily AI news for December 4 is about numbers that stopped hiding. The NSA said AI research now threatens the encryption protecting the internet. Salesforce stopped publishing its AI revenue. Banks began moving billions in chip debt off their own books.
+The daily AI news for December 4 is about numbers that stopped hiding. The AI news today is about who had to publish them. The NSA said AI research now threatens the encryption protecting the internet. Salesforce stopped publishing its AI revenue. Banks began moving billions in chip debt off their own books.
 
 Those stories look unrelated. They share one move: the cost or the risk became visible, so the party holding it changed the reporting.
 
