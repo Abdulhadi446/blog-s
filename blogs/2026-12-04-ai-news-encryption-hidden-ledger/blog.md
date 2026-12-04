@@ -6,7 +6,7 @@ date: 2026-12-04
 updated: 2026-12-04
 slug: 2026-12-04-ai-news-encryption-hidden-ledger
 image_alt: "Futuristic AI newsroom with two humanoid robots, a glowing AI sign above a world map, a NEWS desk and holographic data screens"
-description: "Daily AI news for Dec 4. AI news today: an NSA encryption warning, Salesforce hiding AI revenue, and banks moving chip debt off the books."
+description: "Daily AI news for Dec 4. AI news today: an NSA encryption warning, Salesforce stops reporting AI revenue, and banks moving chip debt off the books."
 keywords: daily AI news, AI news today, NSA encryption warning, post-quantum cryptography, Salesforce AI revenue, AI chip debt, Redmond surveillance, xAI methane, AI jobs
 tags: AI, LLM, TechNews, Security, Policy, Chips
 ---
