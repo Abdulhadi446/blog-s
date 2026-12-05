@@ -3,7 +3,7 @@ title: "Daily AI News Dec 4: AI Threatens Encryption and the Meters Went Dark"
 meta_title: "Daily AI News Dec 4: Encryption Warning, Hidden AI Debt"
 author: Abdul Hadi
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 slug: 2026-12-04-ai-news-encryption-hidden-ledger
 image_alt: "Futuristic AI newsroom with two humanoid robots, a glowing AI sign above a world map, a NEWS desk and holographic data screens"
 description: "Daily AI news for Dec 4. AI news today: an NSA encryption warning, Salesforce stops reporting AI revenue, and banks moving chip debt off the books."
@@ -352,7 +352,7 @@ Watch Cloudflare's migration deadline and whether other infrastructure vendors m
 
 Yesterday's briefing covered [Nvidia's orbital datacenter and Meta's chip lease](/blog/2026-12-03-ai-news-orbital-datacenters-rented-chips). The [November monthly recap](/blog/2026-12-01-ai-news-monthly-recap-november) explains the debt layer underneath both.
 
-This briefing runs every day. The weekly roundup connects the week on Mondays. The monthly recap covers the month on the first. All three archives are linked at the top of this page.
+Tomorrow's edition follows [Nvidia's late 10-Q and OpenAI's flat revenue](/blog/2026-12-05-ai-news-nvidia-auditor-openai-revenue). This briefing runs every day. The weekly roundup connects the week on Mondays. The monthly recap covers the month on the first. All three archives are linked at the top of this page.
 
 ## FAQ
 
