@@ -117,7 +117,6 @@ Google can appeal. The 14 channels are the smallest part of the case.
 ### Sources
 
 - [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/), LatinAmerican Post, December 5, 2026
-- [Notícia sobre a decisão de São Paulo](https://www.bbc.com/portuguese/articles/c1e9g7n8l4zo), BBC News Brasil, July 2026
 
 ## Nvidia Admitted the Chips Are Being Smuggled
 
@@ -150,8 +149,8 @@ Nvidia's market value has fallen from $5 trillion to $3.6 trillion. The decline 
 ### Sources
 
 - [Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows](https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows), Euronews, December 4, 2026
-- [Huang says Nvidia chips were diverted to China, reversing denials](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted), Bloomberg, December 2, 2026
-- [Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budget-domestic-chips-after-us-curbs-2026-12-04/), Reuters, December 4, 2026
+- [Huang says Nvidia chips were diverted to China, reversing denials](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china), Bloomberg, December 2, 2026
+- [Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/), Reuters, December 4, 2026
 
 ## OpenAI's Funding Round Shrank by a Third
 
@@ -183,7 +182,7 @@ Both facts are uncomfortable for the IPO story OpenAI has been telling. A public
 
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble), Futurism, December 2, 2026
 - [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-target), The Guardian, December 4, 2026
-- [OpenAI's annualized revenue $20 billion less than previously signaled](https://www.reuters.com/business/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-2026-10-08/), Reuters, October 8, 2026
+- [OpenAI's annualized revenue $20 billion less than previously signaled](https://finance.yahoo.com/technology/article/openais-annualized-revenue-20-billion-lower-than-prior-investor-estimates-174058048.html), Reuters, October 8, 2026
 
 ## Goldman Counted 208,000 AI Layoffs. The Quiet Part Is Age.
 
@@ -277,7 +276,7 @@ Memory is the quiet constraint on AI compute. A canceled plant is a supply signa
 
 - [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/), Reddit, December 4, 2026
 - [Sub-1-Bit Qwen4-35B-A3B: It Runs Natively at 0.74 Bits. It Isn't Good Enough Yet](https://blog.aitherium.com/blog/sub-1-bit-qwen4-35b-littlebit2-awzeal), Aitherium, December 5, 2026
-- [SK Hynix drops plans for $45 billion NAND factory in New York](https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-new-york-2026-12-04/), Reuters, December 4, 2026
+- [SK Hynix drops plans for $45 billion NAND factory in New York](https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/), Reuters, December 4, 2026
 
 ## The Bottom Line
 
