@@ -36,7 +36,7 @@ The loud story is a warning about encryption. The durable story is the differenc
 
 That gap repeats across today's stories. A lab discloses a discovery but not the method. A platform demonetizes a channel but does not remove it. A CEO denies diversion, then concedes it under oath. A company cuts revenue guidance by $20 billion in a month.
 
-For the shape of the week, read the [weekly AI news roundup](/weekly-ai-news). For the month behind these numbers, the [monthly AI news recap](/monthly-ai-news) explains how AI got repriced in November. Every briefing since September sits in the [daily AI news](/daily-ai-news) archive.
+For the shape of the week, read the [weekly AI news roundup](https://blogs.thetrillioniar.me/blog/2026-12-07-ai-news-weekly-roundup-one-day-run-rate) and the [weekly AI news](https://blogs.thetrillioniar.me/weekly-ai-news) archive. For the month behind these numbers, the [monthly AI news recap](/monthly-ai-news) explains how AI got repriced in November. Every briefing since September sits in the [daily AI news](/daily-ai-news) archive.
 
 ## The Crypto Warning Got a Sequel, and the Labs Chose Silence
 
