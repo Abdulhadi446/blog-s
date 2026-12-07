@@ -3,6 +3,7 @@ title: "Weekly AI News Roundup: $3 Billion a Year, Measured on One Day"
 meta_title: "Weekly AI News Roundup: $3B Annualized From One Day"
 author: Abdul Hadi
 date: 2026-12-07
+updated: 2026-12-07
 slug: 2026-12-07-ai-news-weekly-roundup-one-day-run-rate
 image_alt: "Editorial card for the weekly AI news roundup with the headline Three Billion a Year, Measured on One Day and three statistics: $3B annualized from Cyber Monday, an 81% token price drop, and 138 I do not recalls"
 description: "Weekly AI news roundup for Dec 7: OpenAI's $3B ad rate came from one day, Nvidia withdrew its audit opinion, and an 81% token price drop was mostly mix."
@@ -353,7 +354,7 @@ Four things survived the week. AI revenue numbers are now annualized from sample
 
 ### What to Watch Next
 
-Watch Nvidia's refiled 10-Q and the language PwC will sign. Watch whether the EU opens formal proceedings before January. Watch the January 1 deadline for states to certify their AI rules. Watch whether either lab publishes a cryptography timeline.
+Watch Nvidia's refiled 10-Q and the language PwC will sign. Watch whether the EU opens formal proceedings before January. Watch Google's February 1, 2027 deadline for agents to use its Workspace MCP servers. Watch whether either lab publishes a cryptography timeline.
 
 ### The Pattern This Week
 
