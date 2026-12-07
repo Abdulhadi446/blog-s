@@ -1,0 +1,9 @@
+TITLE: AI Speedrun: tokens fell 81%, but only 3% was a price cut
+
+Token prices fell 81% in eleven months, and only 3% of that came from an actual price cut. Caching did 55% of the work, while open-weight models took half the tokens and a sixth of the spend.
+
+H100 rent rose 25% over the same period, and Goldman counts 208,000 AI-attributed layoffs since May 2023.
+
+Every number, sourced: https://blogs.thetrillioniar.me
+
+#AI #AINews #LLM #OpenSource #Chips
