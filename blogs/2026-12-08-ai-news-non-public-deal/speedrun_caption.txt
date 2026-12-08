@@ -1,0 +1,12 @@
+TITLE: Nvidia's secret Beijing clause and NSA's crypto research pause
+
+Hook: Nvidia paid twenty five million dollars then let H200 chips flow to China.
+
+Stories:
+- NSA wants first look at AI crypto research; China is ninety days behind.
+- Bloomberg cut twenty twenty seven neocloud spending by forty percent.
+- MiniMax M4 at two point seven four trillion params matches Nvidia GB300.
+- Anthropic study: fourteen percent more projects zero more papers.
+
+Blog: blogs.thetrillioniar.me
+Hashtags: #AI #Nvidia #NSA #Neocloud #MiniMax #Anthropic
