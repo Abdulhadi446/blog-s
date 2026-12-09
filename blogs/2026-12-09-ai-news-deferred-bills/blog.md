@@ -151,13 +151,13 @@ The routing comes with a rate change. Carbon lists at $4.00 per million input to
 
 Argon launched on September 30 at $2 per million input and $10 per million output. Google called those introductory prices and said they would rise to $4 and $20 after the intro period.
 
-So the doubling was disclosed. What was not disclosed is the exit. Ten weeks after launch, the cheap frontier model is being switched off rather than repriced.
+So the doubling was disclosed. What was not disclosed is the exit. Eleven weeks after launch, the cheap frontier model is being switched off rather than repriced.
 
-### The Replacement Is Smaller and Pricier
+### The Replacement Costs More
 
 Gemini 4 Neon is the cheaper option at $3 and $15 per million tokens, with cached input at $0.15. Google's own notice points developers there for "faster responses and lower per-turn token spend."
 
-Carbon is the larger reasoning model at 46 tokens per second, against Neon's 127. A team that chose Argon for its price now picks between a larger model at twice the cost and a faster one at 1.5 times the cost.
+Carbon is the larger reasoning model at 46 tokens per second, against Neon's 127. A team that chose Argon for its price now picks between Carbon at twice the cost and Neon at 1.5 times the cost.
 
 ### The Contributor Tier Does Not Transfer
 
@@ -167,7 +167,7 @@ That is the hidden cost of model churn. Prompts, evals, rate-limit assumptions a
 
 ### Why It Belongs in This Briefing
 
-The [weekly AI news roundup](https://blogs.thetrillioniar.me/blog/2026-12-07-ai-news-weekly-roundup-one-day-run-rate) found that token prices fell 81% this year, and that almost none of the drop came from list-price cuts. Caching did the work, and open weights took the volume.
+The [December 7 weekly roundup](https://blogs.thetrillioniar.me/blog/2026-12-07-ai-news-weekly-roundup-one-day-run-rate) found that token prices fell 81% this year, and that almost none of the drop came from list-price cuts. Caching did the work, and open weights took the volume.
 
 Today's notice is the other half of that sentence. The list price for a closed frontier model is sticky upward, and the cheap SKU has an expiry date.
 
@@ -225,7 +225,7 @@ The site has had spills too. Up to 6,000 gallons of propylene glycol heat-transf
 
 ### The Cheap Token Has a Second Invoice
 
-Anthropic does not own the turbines. It rents capacity from a company that does. The pollution appears in a county air permit, not in an API price.
+Anthropic is a customer at the site, not its operator. The pollution appears in a county air permit, not in an API price.
 
 That separation is the whole trick of the buildout. A model can be priced per million tokens while its power is priced in asthma, noise and aquifer risk. The customer sees one number. The neighborhood sees another.
 
@@ -233,7 +233,7 @@ That separation is the whole trick of the buildout. A model can be priced per mi
 
 Every lab now competes on cost per token. The fastest way to cut that cost is to bypass the grid and burn gas on site. The fastest way to site a gas plant is to find a county that will approve it.
 
-So the price war and the pollution plume are the same decision, made in two rooms. The [December 7 weekly roundup](https://blogs.thetrillioniar.me/blog/2026-12-07-ai-news-weekly-roundup-one-day-run-rate) traced the price side. This is the bill that arrives later.
+So the price war and the pollution plume are the same decision, made in two rooms. The December 7 roundup traced the price side. This is the bill that arrives later.
 
 ### Sources
 
