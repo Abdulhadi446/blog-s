@@ -1,0 +1,13 @@
+TITLE: An open model matched Claude with zero refusals
+
+Hook: An open model matched Claude Mythos 5 on every cyber range - zero refusals.
+
+Stories:
+- Anthropic wrote a research ban into its usage policy, effective December 8.
+- Microsoft told Congress AI is slipping out of control and asked for a law.
+- Gemini 4 Argon retires December 15 at double the price: $2 to $4 in, $10 to $20 out.
+- McClatchy ordered reporters to run copy through its AI agent weekly, or face discipline.
+- A satellite caught the plume from gas turbines powering a Memphis data center - 6,000 gallons.
+
+Blog: blogs.thetrillioniar.me
+Hashtags: #AI #Anthropic #Microsoft #Google #OpenWeights #DataCenters #AINews
