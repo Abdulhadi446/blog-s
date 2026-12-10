@@ -1,0 +1,13 @@
+TITLE: 30 million ChatGPT queries now equal one shower
+
+Hook: Thirty million typical ChatGPT queries now use the water of one shower, per OpenAI's own report.
+
+Stories:
+- Hawley introduced a one-year moratorium on new AI data centers, the first from a Republican.
+- Music publishers say Anthropic's CEO admitted approving LibGen torrenting; 714 works, up to $107M.
+- Weight Space Labs trained a 3B model on 50,000 curated neural networks.
+- Claude Explore gave teams an artifact gallery; Klaviyo built over 7,000 this year.
+- Gemini 4 is inside seven coding agents, including OpenCode, through January 9, 2027.
+
+Blog: blogs.thetrillioniar.me
+Hashtags: #AI #OpenAI #ChatGPT #Anthropic #Gemini #DataCenters #AINews
