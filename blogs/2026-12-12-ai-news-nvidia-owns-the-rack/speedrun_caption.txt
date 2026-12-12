@@ -1,0 +1,2 @@
+TITLE: Nvidia stopped selling its AI racks. It rents them now.
+Every rack Nvidia ships now belongs to Nvidia for life: it keeps ownership, inspects the hardware, and tracks every GPU. Anthropic raised its own automated-R&D risk rating from low to "uncertain" and pushed frontier pretraining to January. OpenAI retired 12 models in one day, and the GPT-5 mini replacement costs $3 more per million output tokens. Full brief: https://blogs.thetrillioniar.me/blog/2026-12-12-ai-news-nvidia-owns-the-rack #AI #Nvidia #OpenAI #Anthropic #AINews
