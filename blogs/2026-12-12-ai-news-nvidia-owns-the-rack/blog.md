@@ -3,6 +3,7 @@ title: "Daily AI News Dec 12: Nvidia Keeps the Keys to the Rack"
 meta_title: "Daily AI News Dec 12: Nvidia Keeps the Rack It Sells"
 author: Abdul Hadi
 date: 2026-12-12
+updated: 2026-12-12
 slug: 2026-12-12-ai-news-nvidia-owns-the-rack
 image_alt: "Split illustration of a white humanoid robot labeled Anthropic Claude facing a black robot labeled OpenAI ChatGPT across chess pieces, with a rising bar chart and the text The AI race is not about models, it is about moves"
 description: "Daily AI news for Dec 12: Nvidia will rent racks it owns, Anthropic raised its AI R&D risk rating, and OpenAI eyes a 2027 IPO after retiring 12 models."
