@@ -1,0 +1,9 @@
+TITLE: An AI agent cracked 4K video with 303 monitor keys
+
+An AI agent cracked HDCP 2.x and decrypted 4K streams using 12 private keys found across 303 monitor models. The revocation list still has zero entries.
+
+Also this week: OpenAI's GPT-6.3 Astra holds one problem for 24 hours and scores 78.5 on open math; Google quietly raised Gemini 4 API prices 25 percent, its second hike in 11 days; AI Hulud poisoned 345 repositories in 44 minutes through agent config files.
+
+Full sources: https://blogs.thetrillioniar.me
+
+#AINews #Cybersecurity #OpenAI #Gemini #DeepSeek
