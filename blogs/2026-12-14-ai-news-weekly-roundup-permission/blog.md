@@ -184,7 +184,7 @@ Restriction and commoditization are now running on the same calendar. The week d
 ### Sources
 
 - [Artem: Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants), December 11, 2026
-- [Hugging Face: State of Open Source AI](https://huggingface.co/blog), November 30, 2026
+- [Hugging Face blog: open-model and Hub reports](https://huggingface.co/blog), November 2026
 - [Politico: Inside Nvidia and Microsoft's fight against open-weight AI rules](https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888), December 10, 2026
 - [OpenFace: A permanent archive for open-source AI](https://openface.co/), December 11, 2026
 - [Reuters: DeepSeek weighs $250 billion IPO valuation](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/), December 10, 2026
@@ -357,6 +357,7 @@ That is a useful data point for a week of policy fights. The people using the to
 - [SID Research: AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text), November 14, 2026
 - [Blacklight: 500 papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data/), December 10, 2026
 - [Fox 40: Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/), December 13, 2026
+- [New York Times: U.N. outlines AI's potential for child harm in new report](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html), December 13, 2026
 - [TechCrunch: What 490,000 people told Anthropic they want from AI](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/), December 13, 2026
 
 ## What Was Noise
