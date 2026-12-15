@@ -3,7 +3,7 @@ title: "Weekly AI News Roundup: The Week Every Door Got a Lock"
 meta_title: "Weekly AI News Roundup: The Week AI Sold Permission"
 author: Abdul Hadi
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 slug: 2026-12-14-ai-news-weekly-roundup-permission
 image_alt: "Editorial card for the weekly AI news roundup with the headline The Week Every Door Got a Lock and three statistics: a 42% OpenAI revenue shortfall, a 25% Gemini 4 price rise, and 345 poisoned repositories"
 description: "Weekly AI news roundup, Dec 14: Anthropic banned the crypto research its models enabled, Congress drafted an open-weight guest list, and Nvidia kept the racks."
@@ -421,3 +421,5 @@ This is the [weekly AI news roundup](https://blogs.thetrillioniar.me/weekly-ai-n
 Last Monday's edition, [the week AI's numbers were multiplied](https://blogs.thetrillioniar.me/blog/2026-12-07-ai-news-weekly-roundup-one-day-run-rate), traced a $3 billion ad rate back to one day. The [December 11 briefing](https://blogs.thetrillioniar.me/blog/2026-12-11-ai-news-missing-download-receipt) covered the TRACE Act's first draft and Anthropic's self-improvement paper. The [December 13 briefing](https://blogs.thetrillioniar.me/blog/2026-12-13-ai-news-the-queue) counted the Texas data centers with no customers.
 
 For the month behind these numbers, read the [November 2026 monthly AI news recap](https://blogs.thetrillioniar.me/blog/2026-12-01-ai-news-monthly-recap-november).
+
+The next morning, the [December 15 briefing](https://blogs.thetrillioniar.me/blog/2026-12-15-ai-news-speed-by-the-hour) picked up the thread with OpenAI's Skydive, which sells computer use by the hour.
