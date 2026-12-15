@@ -1,0 +1,9 @@
+TITLE: OpenAI's new agent is 26x faster, with the same accuracy
+
+OpenAI's Skydive streams your desktop and answers 17 times faster on Default, 26 times faster on Fastest — with accuracy "similar" to GPT-6.1 Terra. The fastest Pro 500 tier buys just 2.7 hours a week, one ninth of Default's 25.
+
+Also today: Google's new Gemini agent does inbox and calendar work free in four countries; TeraWulf is selling a $5.25 billion bond for Anthropic's Kentucky campus, and Anthropic is helping pay the interest; and 41 of 41 Lean proofs passed every check at 14.5 million lines nobody can read.
+
+Full sources: https://blogs.thetrillioniar.me
+
+#AINews #OpenAI #Gemini #Anthropic #HuggingFace
