@@ -137,8 +137,7 @@ None of this is improper. It is how large infrastructure gets financed when the 
 ### Sources
 
 - [Bloomberg: Anthropic offers rare interest-cost subsidy for data center debt](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project), December 14, 2026
-- [TheEnergyMag: TeraWulf plans $5.25B bond for Anthropic Kentucky data center](https://theenergymag.com/), December 14, 2026
-- [TeraWulf: 20-year Anthropic lease expected to generate $19B](https://www.terawulf.com/news), October 23, 2026
+- [TeraWulf: CEO touts $19B lease agreement with Anthropic](https://www.terawulf.com/resources/fantastic-contract-terawulf-ceo-touts-19b-lease-agreement-with-anthropic), October 2026
 - [New York Times: Nvidia will back Anthropic's data center expansion](https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html), December 14, 2026
 
 ## 14.5 Million Lines of Proof No Human Can Read
