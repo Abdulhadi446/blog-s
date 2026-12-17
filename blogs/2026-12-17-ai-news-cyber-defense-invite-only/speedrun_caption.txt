@@ -1,0 +1,7 @@
+TITLE: AI Speedrun: 140 Chrome bugs Google won't sell you
+Google's best cyber model found 140 unknown Chrome bugs, then locked it behind an invite-only form. The free attack tool breached 81 U.S. government servers in 13 hours.
+- Google pays a record $1B FTC fine and gives K-12 schools an AI-free search.
+- AI-written CT reports had major errors in 57 of 70 cases, while DeepSeek ties the top five at 13 cents a task.
+- Anthropic's index: 78% of owners expect AI to raise their pay, but only 49% of employees do.
+Full sources: https://blogs.thetrillioniar.me/blog/2026-12-17-ai-news-cyber-defense-invite-only
+#AINews #Cybersecurity #Google #DeepSeek #Anthropic

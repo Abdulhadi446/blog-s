@@ -9430,3 +9430,4 @@
 127.0.0.1 - - [11/Oct/2026 18:48:48] "GET /blog/ai-news-october-11-claude-homicide-tip-nadella-emergency-brake-coding-agents HTTP/1.1" 200 -
 127.0.0.1 - - [11/Oct/2026 18:48:53] "GET / HTTP/1.1" 200 -
 127.0.0.1 - - [11/Oct/2026 18:49:06] "GET / HTTP/1.1" 200 -
+[91m[1mError: [0mEBADF: bad file descriptor, pread
