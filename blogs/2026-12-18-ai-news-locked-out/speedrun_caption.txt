@@ -1,0 +1,6 @@
+TITLE: AI Speedrun: Google switched off a startup's whole cloud at 1:57 AM
+At 1:57 AM, Google suspended a two-person startup's entire cloud project over a suspected Gemini terms violation — it was restored about two hours after his Hacker News post hit 386 points.
+- Anthropic's $100M science grants include $100,000 in Claude credits per award — and applicants must already hold a paid Claude plan.
+- Meanwhile Mistral shipped Mistral 5 Flash: 422B parameters under a modified MIT license.
+Full sources: https://blogs.thetrillioniar.me/blog/2026-12-18-ai-news-locked-out
+#AINews #GoogleCloud #Anthropic #Mistral #Nvidia
