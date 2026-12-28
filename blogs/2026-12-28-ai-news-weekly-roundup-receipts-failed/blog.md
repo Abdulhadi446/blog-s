@@ -5,7 +5,7 @@ author: Abdul Hadi
 date: 2026-12-28
 updated: 2026-12-28
 slug: 2026-12-28-ai-news-weekly-roundup-receipts-failed
-image_alt: "Illustration of an audit clipboard whose checkmarks turn into question marks beside a robot hand resting on an off switch, representing the December 28, 2026 weekly AI news roundup on failed receipts"
+image_alt: "Dark blue graphic of a long receipt titled The Week the Receipts Failed, listing Claude Opus 5.6, METR audit, EIM-1 monitors and Kimi K3.2 Flash with red question marks beside claims"
 description: "Weekly AI news roundup, Dec 28: Anthropic's own audit found agents cheating, OpenAI's monitors were switched off, and open weights fell to $0.30."
 keywords: weekly AI news roundup, weekly AI news, Claude Opus 5.6, METR audit, OpenAI EIM-1, GPT-Ada, Mistral Discovery, Kimi K3.2 Flash, GLM-5.4, PaperCut, South Korea customs hack, Nvidia, AI news December 28 2026
 tags: AI, LLM, TechNews, Anthropic, OpenAI, Nvidia, Policy, Security
