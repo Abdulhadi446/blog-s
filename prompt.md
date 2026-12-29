@@ -150,6 +150,9 @@ git push origin main
 
 Also add the README.md change to the same commit (or a follow-up commit).
 
+# Note: when invoking `opencode run`, pass `--auto` as a separate flag BEFORE the message string: 
+# `opencode run --auto "$(cat prompt.md)"`. If `--auto` sits inside the quoted prompt text it becomes 
+# plain message text, not the auto-approve flag, and the run stalls waiting for tool approvals.
 ## CRITICAL: opencode run Configuration
 
 The `opencode run` command MUST use the default model. Do NOT use `--model radixark/daisyrose-27b` — that model is not available and causes a "User not found" session drain error that aborts the entire run before any work is done.
@@ -169,3 +172,4 @@ The `publish_devto.py` script has a bug: it reads `DEVTO_KEY` from the environme
 The `add_image.sh` script searches ALL blog directories for posts missing images. It is slow but correct. Run it after writing blog.md.
 
 For Hacker News research, use `https://hn.algolia.com/api/v1/search_by_date?query=<term>&tags=story&numericFilters=created_at_i%3E<unix_timestamp>`. The plain `search` endpoint returns mostly historical results. Use `created_at_i` numeric filters with a timestamp from 3 days ago to get recent stories.
+# Completed on 2026-12-29: Daily AI news briefing published successfully.
