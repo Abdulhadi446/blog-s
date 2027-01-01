@@ -172,4 +172,6 @@ The `publish_devto.py` script has a bug: it reads `DEVTO_KEY` from the environme
 The `add_image.sh` script searches ALL blog directories for posts missing images. It is slow but correct. Run it after writing blog.md.
 
 For Hacker News research, use `https://hn.algolia.com/api/v1/search_by_date?query=<term>&tags=story&numericFilters=created_at_i%3E<unix_timestamp>`. The plain `search` endpoint returns mostly historical results. Use `created_at_i` numeric filters with a timestamp from 3 days ago to get recent stories.
-# Completed on 2026-12-29: Daily AI news briefing published successfully.
+# Completed on 2026-12-31: Daily AI news briefing published successfully.
+
+# Resume note: if a run is interrupted after STEP 2 (blog.md written), resume at STEP 3 — do not rewrite the post; generate/confirm image.png, git add/commit/push, publish to dev.to with DEVTO_KEY exported, update README latest edition, then verify URLs.
