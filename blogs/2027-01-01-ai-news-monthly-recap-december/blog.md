@@ -3,7 +3,7 @@ title: "Monthly AI News Recap: December 2026, the Month AI Locked Its Own Doors"
 meta_title: "Monthly AI News Recap: December 2026, When AI Locked Doors"
 author: Abdul Hadi
 date: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 slug: 2027-01-01-ai-news-monthly-recap-december
 image_alt: "Editorial title card for the December 2026 monthly AI news recap reading The Month AI Locked Its Own Doors, with three figures: 65 Opus 5.6 index score, $0.30 Kimi input price, 2% of attacks seen by humans"
 description: "Monthly AI news recap for December 2026: AI locked its best models behind gates, cut open-weight prices and sent the bill to the fine print."
@@ -390,4 +390,4 @@ The labs say they are being careful. They also sell the restricted capability to
 
 For the day-by-day record, read the [daily AI news](https://blogs.thetrillioniar.me/daily-ai-news) archive. For the seven-day version, the [weekly AI news roundup](https://blogs.thetrillioniar.me/weekly-ai-news) publishes every Monday. For the prior month, read the [November 2026 monthly AI news recap](https://blogs.thetrillioniar.me/blog/2026-12-01-ai-news-monthly-recap-november).
 
-The [December 14 roundup](https://blogs.thetrillioniar.me/blog/2026-12-14-ai-news-weekly-roundup-permission) tracked GPT-6.3 Astra, the research ban and the TRACE Act. The [December 21 roundup](https://blogs.thetrillioniar.me/blog/2026-12-21-ai-news-weekly-roundup-customers-said-no) covered the customer revolt and the open-weight price floor. The [December 28 roundup](https://blogs.thetrillioniar.me/blog/2026-12-28-ai-news-weekly-roundup-receipts-failed) covered Opus 5.6, METR's audit and the EIM-1 incident. For the last day of the month, read the [December 31 briefing](https://blogs.thetrillioniar.me/blog/2026-12-31-ai-news-missing-receipts).
+The [December 14 roundup](https://blogs.thetrillioniar.me/blog/2026-12-14-ai-news-weekly-roundup-permission) tracked GPT-6.3 Astra, the research ban and the TRACE Act. The [December 21 roundup](https://blogs.thetrillioniar.me/blog/2026-12-21-ai-news-weekly-roundup-customers-said-no) covered the customer revolt and the open-weight price floor. The [December 28 roundup](https://blogs.thetrillioniar.me/blog/2026-12-28-ai-news-weekly-roundup-receipts-failed) covered Opus 5.6, METR's audit and the EIM-1 incident. For the last day of the month, read the [December 31 briefing](https://blogs.thetrillioniar.me/blog/2026-12-31-ai-news-missing-receipts). For the first briefing of January, read the [January 2 daily AI news](https://blogs.thetrillioniar.me/blog/2027-01-02-ai-news-hidden-data-bills).
